@@ -1,0 +1,48 @@
+{
+ "repo": "30000-development-apis-for-agents-by-agentpopulation",
+ "title": "Development projects API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 30024,
+ "unique_urls": 30024,
+ "services": 4419,
+ "formats": {
+  "json": 29182,
+  "xml": 428,
+  "geojson": 190,
+  "csv": 224
+ },
+ "categories": {
+  "Government & Open Data": 11842,
+  "Navigation & Geo/Maps": 11413,
+  "Transport & Mobility": 2228,
+  "Hydrology & Oceans": 1540,
+  "Environment": 911,
+  "Energy": 760,
+  "Statistics & Economy": 405,
+  "Hazards": 401,
+  "Weather & Climate": 254,
+  "Aviation": 74,
+  "Health": 70,
+  "Science": 57,
+  "Maritime": 53,
+  "Finance": 16
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `development, redevelopment, proposed`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Development_projects_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 30024
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
